@@ -5,6 +5,11 @@
     <loc>http://localhost:1313/mypage/fr/authors/</loc>
     <xhtml:link
                 rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/mypage/authors/"
+                />
+    <xhtml:link
+                rel="alternate"
                 hreflang="fr"
                 href="http://localhost:1313/mypage/fr/authors/"
                 />
@@ -12,11 +17,6 @@
                 rel="alternate"
                 hreflang="kr"
                 href="http://localhost:1313/mypage/kr/authors/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/mypage/authors/"
                 />
   </url><url>
     <loc>http://localhost:1313/mypage/fr/categories/</loc>
@@ -39,11 +39,6 @@
     <loc>http://localhost:1313/mypage/fr/series/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/mypage/series/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="fr"
                 href="http://localhost:1313/mypage/fr/series/"
                 />
@@ -51,6 +46,11 @@
                 rel="alternate"
                 hreflang="kr"
                 href="http://localhost:1313/mypage/kr/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/mypage/series/"
                 />
   </url><url>
     <loc>http://localhost:1313/mypage/fr/</loc>
@@ -73,11 +73,6 @@
     <loc>http://localhost:1313/mypage/fr/tags/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="kr"
-                href="http://localhost:1313/mypage/kr/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/mypage/tags/"
                 />
@@ -85,6 +80,11 @@
                 rel="alternate"
                 hreflang="fr"
                 href="http://localhost:1313/mypage/fr/tags/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="kr"
+                href="http://localhost:1313/mypage/kr/tags/"
                 />
   </url>
 </urlset>

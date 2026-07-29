@@ -5,14 +5,13 @@
     {{ partialCached "home/author.html" . }}
 
     {{ partialCached "home/social.html" . }}
+    
+    <div class="content" style="margin-top: 2rem; margin-bottom: 3rem;">
+      {{ .Content }}
+    </div>
 
-    <!-- YOUR CUSTOM RECENT WORKS BLOCK -->
-    <div class="selected-projects" style="margin-top: 3.5rem;">
-      <h2>Selected Projects</h2>
+    <div class="content" style="margin-top: 2rem;">
       
-      <!-- Flex container to stack the projects cleanly -->
-      <div style="display: flex; flex-direction: column; gap: 2.5rem; align-items: center; margin-top: 1.5rem;">
-        
         <!-- Filter: Only "projects" where "selected" is true -->
         {{ range where (where .Site.RegularPages "Type" "projects") "Params.selected" true }}
           
@@ -20,7 +19,7 @@
             <!-- If an image exists in front matter, display it -->
             {{ if .Params.image }}
               <a href="{{ .RelPermalink }}">
-                <img src="{{ .Params.image}}" alt="{{ .Title }}" style="width: 100%; border-radius: 8px; margin-bottom: 0.8rem; object-fit: cover; aspect-ratio: 16/9; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                <img src="{{ .Params.image | relURL }}" alt="{{ .Title }}" style="width: 100%; border-radius: 8px; margin-bottom: 0.8rem; object-fit: cover; aspect-ratio: 16/9; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
               </a>
             {{ end }}
             
@@ -32,9 +31,8 @@
         {{ end }}
       </div>
     </div>
-    <!-- END CUSTOM BLOCK -->
-  
   </div>
+
   {{ partialCached "home/extensions.html" . }}
 </section>
 

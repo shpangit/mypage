@@ -2,6 +2,30 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
+    <loc>http://localhost:1313/mypage/</loc>
+    <lastmod>2026-07-29T21:43:00+09:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/mypage/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="kr"
+                href="http://localhost:1313/mypage/kr/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/mypage/fr/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/mypage/life-path/</loc>
+    <lastmod>2026-07-29T21:43:00+09:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/mypage/about/</loc>
+    <lastmod>2026-07-29T21:26:00+09:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/mypage/projects/graph-ml/</loc>
     <lastmod>2026-07-14T22:52:03+09:00</lastmod>
     <xhtml:link
@@ -26,24 +50,6 @@
                 rel="alternate"
                 hreflang="kr"
                 href="http://localhost:1313/mypage/kr/projects/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/mypage/</loc>
-    <lastmod>2026-07-14T22:52:03+09:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/mypage/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="kr"
-                href="http://localhost:1313/mypage/kr/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="fr"
-                href="http://localhost:1313/mypage/fr/"
                 />
   </url><url>
     <loc>http://localhost:1313/mypage/authors/</loc>
