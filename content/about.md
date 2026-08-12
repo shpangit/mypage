@@ -24,10 +24,48 @@ Hi! Welcome to my personal webpage.
 - Optional: List relevant coursework, honors, or extracurricular activities.
 
 ## Programming tools
-- Python: numpy, scipy, scikit-learn, PyTorch, Jax
-- Docker
-- Git
-- Linux (Ubuntu)
+<style>
+  .skill-badge {
+    display: inline-block;
+    padding: 0.4rem 0.9rem;
+    margin: 0.2rem 0.4rem 0.6rem 0;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    background: rgba(128, 128, 128, 0.1);
+    border: 1px solid rgba(128, 128, 128, 0.3);
+    transition: all 0.2s ease;
+    cursor: default;
+  }
+  .skill-badge:hover {
+    transform: translateY(-3px);
+    background: rgba(128, 128, 128, 0.2);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+  .skills-category {
+    margin-top: 1.2rem;
+    margin-bottom: 0.6rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+  }
+</style>
+
+<div class="skills-category">🐍 Python & Ecosystem</div>
+<div>
+  <span class="skill-badge">Python</span>
+  <span class="skill-badge">NumPy</span>
+  <span class="skill-badge">SciPy</span>
+  <span class="skill-badge">Scikit-Learn</span>
+  <span class="skill-badge">PyTorch</span>
+  <span class="skill-badge">JAX</span>
+</div>
+
+<div class="skills-category">⚙️ Dev & Systems</div>
+<div>
+  <span class="skill-badge">Docker</span>
+  <span class="skill-badge">Git</span>
+  <span class="skill-badge">Linux (Ubuntu)</span>
+</div>
 
 ## Language
 - :fr: French: Native

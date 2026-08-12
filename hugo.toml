@@ -206,6 +206,11 @@ name = "Projects"
 weight = 2
 url = "projects/"
 
+[[languages.en.menu.main]]
+name = "CV"
+weight = 3
+url = "cv/"
+
 # [[languages.en.menu.main]]
 # name = "Projects"
 # weight = 3
@@ -234,6 +239,11 @@ name = "프로젝트"
 weight = 2
 url = "projects/"
 
+[[languages.kr.menu.main]]
+name = "CV"
+weight = 3
+url = "cv/"
+
 # Français
 [languages.fr]
 label = ":fr:"
@@ -245,4 +255,9 @@ info = ["Développeur","Ingénieur Machine Learning", "[pang.sh@hotmail.com](mai
 name = "Présentation"
 weight = 1
 url = "about/"
+
+[[languages.fr.menu.main]]
+name = "CV"
+weight = 3
+url = "cv/"
 

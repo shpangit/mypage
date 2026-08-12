@@ -39,11 +39,6 @@
     <loc>http://localhost:1313/mypage/fr/series/</loc>
     <xhtml:link
                 rel="alternate"
-                hreflang="fr"
-                href="http://localhost:1313/mypage/fr/series/"
-                />
-    <xhtml:link
-                rel="alternate"
                 hreflang="kr"
                 href="http://localhost:1313/mypage/kr/series/"
                 />
@@ -51,6 +46,11 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/mypage/series/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="fr"
+                href="http://localhost:1313/mypage/fr/series/"
                 />
   </url><url>
     <loc>http://localhost:1313/mypage/fr/</loc>

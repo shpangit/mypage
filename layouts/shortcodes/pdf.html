@@ -1,0 +1,6 @@
+<div class="pdf-container" style="width: 100%; height: 850px; margin: 2rem 0;">
+  <iframe src="{{ .Get "src" | relURL }}" width="100%" height="100%" style="border: none; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+    <p>Your browser does not support PDFs. 
+    <a href="{{ .Get "src" | relURL }}">Download the PDF</a>.</p>
+  </iframe>
+</div>
