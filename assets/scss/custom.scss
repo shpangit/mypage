@@ -1,23 +1,12 @@
 // Site-wide custom styles, loaded via `customSCSS` in hugo.toml.
 // Neutral rgba colours so everything works in both light and dark mode.
 
-// --- Homepage intro: one-liner on top, presentation below --------------------
+// --- Homepage intro: short presentation under the header -------------------
 // Note: the theme sets html { font-size: 62.5% }, so 1rem = 10px here.
 .home-intro {
   max-width: 72rem; // ~720px, inside the theme's 90rem container
   margin: 2.5rem auto 3rem;
   line-height: 1.7;
-
-  // The one-liner (first paragraph) reads as a headline
-  p:first-child {
-    font-size: 2.4rem; // ~24px
-    line-height: 1.4;
-    margin-bottom: 1.6rem;
-  }
-
-  p:not(:first-child) {
-    opacity: 0.85;
-  }
 }
 
 // --- Skill badges (About page) ---------------------------------------------
