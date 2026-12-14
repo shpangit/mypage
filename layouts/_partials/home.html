@@ -6,7 +6,8 @@
 
     {{ partialCached "home/social.html" . }}
     
-    <div class="content" style="margin-top: 2rem; margin-bottom: 3rem;">
+    <!-- Own class (not .content, which the theme makes a flex row) so the one-liner and the presentation stack vertically -->
+    <div class="home-intro">
       {{ .Content }}
     </div>
 

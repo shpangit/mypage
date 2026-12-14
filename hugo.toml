@@ -27,7 +27,7 @@ author = "SungHyuk PANG"
 description = "Sung-Hyuk Pang, Machine Learning Research Engineer. Information theory, representation learning and ML surrogate models for simulation."
 keywords = "machine learning, research engineer, information theory, information bottleneck, representation learning, surrogate models, geometric deep learning, time series"
 # info = ["Machine Learning Engineer", "Information Theory, Stats & App. Maths", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
-info = ["Machine Learning Research Engineer", "Ph.D. · Information Theory & ML", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
+info = ["Machine Learning Research Engineer", "Ph.D. in Signal Processing", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
 avatarURL = "images/avatar.jpg"
 # gravatar = "john.doe@example.com"
 dateFormat = "January 2, 2006"
@@ -228,7 +228,7 @@ label = ":kr:"
 [languages.kr.params]
 author = "방성혁"
 description = "방성혁, 머신러닝 리서치 엔지니어. 정보이론, 표현 학습, 시뮬레이션을 위한 머신러닝 대리 모델."
-info = ["머신러닝 리서치 엔지니어", "박사 · 정보이론 & 머신러닝", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
+info = ["머신러닝 리서치 엔지니어", "신호처리 박사", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
 
 [[languages.kr.menu.main]]
 name = "소개"
@@ -251,7 +251,7 @@ label = ":fr:"
 
 [languages.fr.params]
 description = "Sung-Hyuk Pang, ingénieur de recherche en machine learning. Théorie de l'information, apprentissage de représentations et modèles de substitution pour la simulation."
-info = ["Ingénieur de recherche en Machine Learning", "Docteur · Théorie de l'information & ML", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
+info = ["Ingénieur de recherche en Machine Learning", "Docteur en traitement du signal", "[pang.sh@hotmail.com](mailto:pang.sh@hotmail.com)"]
 
 [[languages.fr.menu.main]]
 name = "Présentation"
