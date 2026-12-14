@@ -1,0 +1,67 @@
+{{ define "title" }}
+  {{ .Title }} · {{ .Site.Title }}
+{{ end }}
+
+{{ define "content" }}
+<section class="container post project">
+  <article>
+    <header>
+      <div class="post-title">
+        <h1 class="title">{{ .Title }}</h1>
+      </div>
+
+      {{ with .Description }}
+        <p class="project-description">{{ . }}</p>
+      {{ end }}
+
+      <div class="post-meta">
+        {{ if or .Params.period .Params.role }}
+          <div class="project-facts">
+            {{ with .Params.period }}
+              <span><i class="fa-solid fa-calendar" aria-hidden="true"></i> {{ . }}</span>
+            {{ end }}
+            {{ with .Params.role }}
+              <span><i class="fa-solid fa-user" aria-hidden="true"></i> {{ . }}</span>
+            {{ end }}
+          </div>
+        {{ end }}
+        {{ with .GetTerms "tags" }}{{ partial "taxonomy/tags.html" . }}{{ end }}
+      </div>
+
+      {{/* Buttons in a fixed order; empty links are hidden */}}
+      {{ $icons := dict
+          "code"   "fa-brands fa-github"
+          "paper"  "fa-solid fa-file-lines"
+          "slides" "fa-solid fa-person-chalkboard"
+          "demo"   "fa-solid fa-play" }}
+      {{ $links := .Params.links | default dict }}
+      {{ if or $links.code $links.paper $links.slides $links.demo }}
+        <div class="project-links">
+          {{ range $key := slice "code" "paper" "slides" "demo" }}
+            {{ with index $links $key }}
+              <a class="project-link" href="{{ . }}" target="_blank" rel="noopener">
+                <i class="{{ index $icons $key }}" aria-hidden="true"></i> {{ i18n (printf "project_%s" $key) }}
+              </a>
+            {{ end }}
+          {{ end }}
+        </div>
+      {{ end }}
+    </header>
+
+    <div class="post-content">
+      {{ with .Params.image }}
+        <img class="project-cover" src="{{ . | relURL }}" alt="{{ $.Title }}">
+      {{ end }}
+      {{ .Content }}
+    </div>
+
+    <footer class="project-footer">
+      {{ with .Parent }}
+        <a href="{{ .RelPermalink }}">← {{ i18n "project_all" }}</a>
+      {{ end }}
+    </footer>
+  </article>
+
+  {{ partial "posts/math.html" . }}
+</section>
+{{ end }}

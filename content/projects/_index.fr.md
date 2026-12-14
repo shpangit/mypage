@@ -2,4 +2,4 @@
 title: "Projets"
 ---
 
-La plupart des projets sont présentés en anglais (mention EN).
+Une sélection de projets issus de mes travaux de recherche et de mes missions industrielles.

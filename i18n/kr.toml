@@ -1,0 +1,11 @@
+# Site-specific strings. The site's Korean language key is "kr" (the theme's own file is ko.toml).
+[project_code]
+other = "코드"
+[project_paper]
+other = "논문"
+[project_slides]
+other = "발표 자료"
+[project_demo]
+other = "데모"
+[project_all]
+other = "전체 프로젝트"

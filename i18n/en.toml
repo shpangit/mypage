@@ -1,0 +1,11 @@
+# Site-specific strings (merged with the theme's own i18n files)
+[project_code]
+other = "Code"
+[project_paper]
+other = "Paper"
+[project_slides]
+other = "Slides"
+[project_demo]
+other = "Demo"
+[project_all]
+other = "All projects"
