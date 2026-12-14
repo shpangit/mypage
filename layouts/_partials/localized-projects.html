@@ -1,0 +1,24 @@
+{{- /*
+  "English first" project list.
+  Returns every English project page, swapped for its translation in the
+  current language when one exists. Korean and French visitors therefore see
+  all projects, translated where possible and in English otherwise.
+*/ -}}
+{{- $lang := site.Language.Lang -}}
+{{- $src := site.GetPage "/projects" -}}
+{{- with $src -}}
+  {{- range .AllTranslations -}}
+    {{- if eq .Language.Lang "en" -}}{{- $src = . -}}{{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $pages := slice -}}
+{{- with $src -}}
+  {{- range .Pages -}}
+    {{- $p := . -}}
+    {{- range .Translations -}}
+      {{- if eq .Language.Lang $lang -}}{{- $p = . -}}{{- end -}}
+    {{- end -}}
+    {{- $pages = $pages | append $p -}}
+  {{- end -}}
+{{- end -}}
+{{- return $pages -}}

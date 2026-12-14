@@ -4,51 +4,32 @@ date: 2026-07-29T21:26:00+09:00
 draft: false
 ---
 
-Hi! Welcome to my personal webpage. 
+Hi, I'm Sung-Hyuk! Welcome to my personal webpage.
 
-## Experience
+## My path
 
-**Job Title** | *Company Name*  
-*Month Year - Present*  
-- Describe your key responsibilities and achievements here.
-- Highlight specific technologies used or projects completed.
+I studied applied mathematics at Université Paris-Dauphine, then specialised in statistical and financial engineering for my master's degree. My first role in industry was as a data scientist at AXA France, where I analysed and modelled non-life insurance claims.
 
-**Previous Job Title** | *Previous Company Name*  
-*Month Year - Month Year*  
-- Summarize what you accomplished in this role.
+That work drew me towards research. For my Ph.D. at the University of Reims Champagne-Ardenne, carried out together with the financial consulting firm CMG Consulting, I studied how concepts from information theory, such as *Total Correlation* and the *Information Bottleneck*, can improve prediction and analysis of financial data.
 
-## Education
+In 2023 I joined AMSquare in Pohang, Korea, as a Research Engineer. There I lead applied research projects in manufacturing and biotechnology, including ML surrogate models for injection molding simulations built on 3D point clouds and geometric deep learning.
 
-**Degree Name (e.g., B.S. in Computer Science)**  
-*University Name*, Year - Year  
-- Optional: List relevant coursework, honors, or extracurricular activities.
+You can find the full details in my [CV](../cv/).
+
+## What I work on
+
+- **Information theory for machine learning**: Information Bottleneck, Total Correlation, representation learning and dimensionality reduction
+- **Surrogate models for simulation**: replacing costly physical simulations with fast ML models, using 3D point clouds and geometric deep learning
+- **Time series**: sequence models for prediction and trend analysis
+
+## Research
+
+- *Recurrent Variational Information Bottleneck for Time Series Trend Prediction*. Information Theory Workshop (ITW), 2022.
+- *Features extraction with CorEx algorithm for credit default* (in French). GRETSI, French conference on Signal and Image Processing, 2022.
+
+Both with Alban Goupil, Valeriu Vrabie and Loïc Kolodziejczak.
 
 ## Programming tools
-<style>
-  .skill-badge {
-    display: inline-block;
-    padding: 0.4rem 0.9rem;
-    margin: 0.2rem 0.4rem 0.6rem 0;
-    border-radius: 20px;
-    font-size: 0.9rem;
-    font-weight: 600;
-    background: rgba(128, 128, 128, 0.1);
-    border: 1px solid rgba(128, 128, 128, 0.3);
-    transition: all 0.2s ease;
-    cursor: default;
-  }
-  .skill-badge:hover {
-    transform: translateY(-3px);
-    background: rgba(128, 128, 128, 0.2);
-    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-  }
-  .skills-category {
-    margin-top: 1.2rem;
-    margin-bottom: 0.6rem;
-    font-weight: bold;
-    font-size: 1.1rem;
-  }
-</style>
 
 <div class="skills-category">🐍 Python & Ecosystem</div>
 <div>

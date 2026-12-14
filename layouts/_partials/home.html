@@ -12,8 +12,8 @@
 
     <div class="content" style="margin-top: 2rem;">
       
-        <!-- Filter: Only "projects" where "selected" is true -->
-        {{ range where (where .Site.RegularPages "Type" "projects") "Params.selected" true }}
+        <!-- Filter: Only "projects" where "selected" is true (English fallback for kr/fr) -->
+        {{ range where (partial "localized-projects.html" .) "Params.selected" true }}
           
           <div style="max-width: 300px; width: 100%;">
             <!-- If an image exists in front matter, display it -->

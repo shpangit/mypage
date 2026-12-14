@@ -13,7 +13,7 @@
   {{ .Content }}
 
   <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 2.5rem; margin-top: 2.5rem;">
-    {{ range .Pages }}
+    {{ range partial "localized-projects.html" . }}
       <a href="{{ .RelPermalink }}" class="project-card" style="text-decoration: none; color: inherit; display: flex; flex-direction: column; align-items: center; text-align: center; transition: transform 0.2s ease-in-out;">
         
         <div style="width: 100%; aspect-ratio: 1; border-radius: 16px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.08); margin-bottom: 1rem; display: flex; align-items: center; justify-content: center; background-color: var(--gray, #f0f0f0); position: relative;">
@@ -24,7 +24,7 @@
           {{ end }}
         </div>
         
-        <h2 style="font-size: 1.25rem; margin: 0; font-weight: bold; border-bottom: none;">{{ .Title }}</h2>
+        <h2 style="font-size: 1.25rem; margin: 0; font-weight: bold; border-bottom: none;">{{ .Title }}{{ if ne .Language.Lang $.Language.Lang }}<span class="lang-badge">EN</span>{{ end }}</h2>
         
         {{ if .Params.description }}
           <p style="font-size: 0.95rem; opacity: 0.8; margin-top: 0.5rem; line-height: 1.4;">{{ .Params.description }}</p>

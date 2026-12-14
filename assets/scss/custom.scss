@@ -1,0 +1,94 @@
+// Site-wide custom styles, loaded via `customSCSS` in hugo.toml.
+// Neutral rgba colours so everything works in both light and dark mode.
+
+// --- Skill badges (About page) ---------------------------------------------
+.skill-badge {
+  display: inline-block;
+  padding: 0.4rem 0.9rem;
+  margin: 0.2rem 0.4rem 0.6rem 0;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  background: rgba(128, 128, 128, 0.1);
+  border: 1px solid rgba(128, 128, 128, 0.3);
+  transition: all 0.2s ease;
+  cursor: default;
+
+  &:hover {
+    transform: translateY(-3px);
+    background: rgba(128, 128, 128, 0.2);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+}
+
+.skills-category {
+  margin-top: 1.2rem;
+  margin-bottom: 0.6rem;
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+// --- Timeline (Life Path page) ----------------------------------------------
+.timeline {
+  position: relative;
+  margin: 2rem 0;
+  padding-left: 1.6rem;
+  border-left: 2px solid rgba(128, 128, 128, 0.3);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 2rem;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: calc(-1.6rem - 7px);
+    top: 0.35rem;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(128, 128, 128, 0.6);
+    border: 2px solid rgba(128, 128, 128, 0.2);
+  }
+
+  p {
+    margin: 0.3rem 0 0;
+  }
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  opacity: 0.7;
+}
+
+.timeline-title {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.timeline-place {
+  font-style: italic;
+  opacity: 0.85;
+}
+
+// --- CV download link (pdf shortcode) ---------------------------------------
+.pdf-download {
+  text-align: right;
+  margin: 1rem 0 -1rem;
+}
+
+// --- "EN" marker on project cards shown in their English fallback -----------
+.lang-badge {
+  display: inline-block;
+  margin-left: 0.4rem;
+  padding: 0.05rem 0.45rem;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  vertical-align: middle;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  opacity: 0.7;
+}
