@@ -27,8 +27,13 @@ jobs:
       - name: Setup Hugo
         uses: peaceiris/actions-hugo@v3
         with:
-          hugo-version: 'latest'
+          hugo-version: '0.172.2'  # pinned to match local; bump deliberately
           extended: true    # hugo-coder requires the extended version for SCSS
+
+      # The theme compiles SCSS with toCSS, which needs Dart Sass.
+      # (Previously the committed resources/_gen cache hid this.)
+      - name: Install Dart Sass
+        run: sudo snap install dart-sass
 
       - name: Build
         run: hugo --minify
